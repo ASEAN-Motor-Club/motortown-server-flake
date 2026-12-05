@@ -20,7 +20,11 @@
 #
 # Extras deliberately get no update/restart timers, no crash notification and
 # no log streaming — those stay properties of the primary server.
-{ lib, pkgs, ... }: let
+{
+  lib,
+  pkgs,
+  ...
+}: let
   # Mirrors the defaults in backend-options.nix so callers only spell out what
   # differs from a normal server.
   defaults = {
